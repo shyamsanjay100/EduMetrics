@@ -1,17 +1,40 @@
-EduMetrics synthetic demonstration dataset
-All student identities, register numbers, contact details and academic records in these files are fictional and generated for demonstration/testing. They are not real college results.
+# 🎓 EduMetrics — Unified Academic Intelligence System
 
-Files:
+**EduMetrics** is a data-driven academic analytics platform built with Python and Streamlit. It processes multi-semester student grade records, tracks arrear/attempt history, and automates GPA/CGPA calculations based on university credit regulations.
 
-1. Eight-semester wide format. The current data_engine.py must be updated from S[1-6] to S[1-8] in BOTH detect_dataset_type and _normalise_semester_grades before uploading this file.
-2. EduMetrics_Demo_Attempt_History.csv
-   Long format with Subject_Code, Semester, Attempt_Number, Grade, Result_Status, Credits and Source_Record_ID. The currently retrieved data_engine.py's Anna-long normaliser does not retain Semester or Credits in canonical results, so full semester-aware arrear history requires a small data_engine.py enhancement before relying on this file for those views.
-3. EduMetrics_Subject_Credits_GradePoints.csv
-   Credit and grade-point reference for GPA/CGPA calculations.
+🔗 **Live Demo:** [Add your Streamlit App Link Here]
 
-Grade rules requested:
-O=10, A+=9, A=8, B+=7, B=6, C=5, U=0 (Fail), UA=0 (Absent).
-For GPA/CGPA, U and UA should be treated according to the institution's regulation; do not assume these synthetic point values override official regulations.
+## ✨ Key Features
+* **Multi-Format Data Ingestion:** Supports both wide-format semester grade sheets (`8 Semesters`) and long-format attempt histories.
+* **Automated GPA & CGPA Engine:** Dynamically maps grades (`O`, `A+`, `A`, `B+`, `B`, `C`, `U`, `UA`) to credit points for accurate academic scoring.
+* **Arrear & Attempt Tracking:** Monitors subject-wise attempts and result statuses across semesters.
+* **Interactive Analytics Dashboard:** Visualizes student performance trends using clean, interactive charts.
 
-Dataset size is intentionally small (well below 25 MB per file). Names are natural-looking fictional combinations; they are not claimed to be real people.
-AUTHOR: SHYAM SANJAY N
+## 🛠️ Tech Stack
+* **Frontend / Web App:** Streamlit
+* **Data Processing:** Python, Pandas, NumPy
+* **Visualization:** Plotly / Matplotlib
+
+## 📂 Project Structure
+* `app.py` — Main Streamlit web application and UI layout.
+* `data_engine.py` — Core data normalization, validation, and GPA/CGPA calculation engine.
+* `requirements.txt` — Python dependencies for deployment.
+* `EduMetrics_Demo_*.csv` — Synthetic demonstration datasets for testing.
+
+## 🚀 Run Locally
+1. Clone the repository:
+   ```bash
+   git clone https://github.com
+   cd EduMetrics
+   ```
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Launch the Streamlit app:
+   ```bash
+   streamlit run app.py
+   ```
+
+---
+**Author:** Shyam Sanjay N
