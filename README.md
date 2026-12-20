@@ -14,3 +14,4 @@ O=10, A+=9, A=8, B+=7, B=6, C=5, U=0 (Fail), UA=0 (Absent).
 For GPA/CGPA, U and UA should be treated according to the institution's regulation; do not assume these synthetic point values override official regulations.
 
 Dataset size is intentionally small (well below 25 MB per file). Names are natural-looking fictional combinations; they are not claimed to be real people.
+AUTHOR: SHYAM SANJAY N
